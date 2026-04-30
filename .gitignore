@@ -1,0 +1,14 @@
+# Reference inputs (not source — kept locally, regenerable from elsewhere)
+*.mp4
+acutronic_5axis_handoff.tar.gz
+acutronic_5axis_handoff.tar.gz:Zone.Identifier
+video_frames/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor cruft
+.DS_Store
+*.swp
